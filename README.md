@@ -15,7 +15,7 @@ This collection reflects my personal exploration of AI tools, their practical ap
 
 ## Skill Categories
 
-- Critical Thinking & AI Literacy
+- [Critical Thinking & AI Literacy](critical-thinking/README.md)
 - Research & Analysis
 - Productivity & Workflows
 - SEO & Search Analytics
